@@ -1,0 +1,16 @@
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Models/OpenFoodFactsResponse.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/ContentView.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Models/UPCDatabaseResponse.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/KitchenInventoryApp.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Services/BarcodeAPIService.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Services/OpenFoodFactsProvider.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Services/ProductAPIProvider.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Services/UPCDatabaseProvider.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/ViewModels/ProductLookupViewModel.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Views/AddItemView.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Models/APIProduct.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Views/BarcodeScannerView.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Models/BarcodeData.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Views/ItemListView.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Models/Item.swift
+/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/DerivedSources/GeneratedAssetSymbols.swift

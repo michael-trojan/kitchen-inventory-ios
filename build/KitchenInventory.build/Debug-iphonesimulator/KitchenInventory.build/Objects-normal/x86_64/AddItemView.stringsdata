@@ -1,0 +1,112 @@
+{
+  "source": "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Views/AddItemView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Add Item",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 62
+        }
+      },
+      {
+        "comment": "",
+        "key": "Item Details",
+        "location": {
+          "startingColumn": 17,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Expiration",
+        "location": {
+          "startingColumn": 17,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Additional Info",
+        "location": {
+          "startingColumn": 17,
+          "startingLine": 57
+        }
+      },
+      {
+        "comment": "",
+        "key": "Item Name",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 28
+        }
+      },
+      {
+        "comment": "",
+        "key": "Quantity: %lld",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 38
+        }
+      },
+      {
+        "comment": "",
+        "key": "Category",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 40
+        }
+      },
+      {
+        "comment": "",
+        "key": "Barcode",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 31
+        }
+      },
+      {
+        "comment": "",
+        "key": "Has Expiration Date",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "Expiration Date",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 51
+        }
+      },
+      {
+        "comment": "",
+        "key": "Notes",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 58
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 66
+        }
+      },
+      {
+        "comment": "",
+        "key": "Save",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 72
+        }
+      }
+    ]
+  },
+  "version": 1
+}

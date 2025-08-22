@@ -1,0 +1,168 @@
+{
+  "" : {
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/KitchenInventory-master.dia",
+    "emit-module-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/KitchenInventory-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/KitchenInventory-master-emit-module.dia",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/KitchenInventory-master.swiftdeps"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/ContentView.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ContentView.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ContentView.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ContentView.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ContentView.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ContentView.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ContentView~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/KitchenInventoryApp.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/KitchenInventoryApp.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/KitchenInventoryApp.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/KitchenInventoryApp.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/KitchenInventoryApp.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/KitchenInventoryApp.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/KitchenInventoryApp.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/KitchenInventoryApp.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/KitchenInventoryApp~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Models/APIProduct.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/APIProduct.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/APIProduct.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/APIProduct.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/APIProduct.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/APIProduct.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/APIProduct.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/APIProduct.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/APIProduct~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Models/BarcodeData.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeData.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeData.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeData.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeData.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeData.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeData.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeData.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeData~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Models/Item.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/Item.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/Item.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/Item.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/Item.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/Item.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/Item.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/Item.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/Item~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Models/OpenFoodFactsResponse.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsResponse.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsResponse.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsResponse.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsResponse.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsResponse.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsResponse.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsResponse.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsResponse~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Models/UPCDatabaseResponse.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseResponse.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseResponse.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseResponse.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseResponse.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseResponse.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseResponse.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseResponse.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseResponse~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Services/BarcodeAPIService.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeAPIService.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeAPIService.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeAPIService.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeAPIService.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeAPIService.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeAPIService.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeAPIService.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeAPIService~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Services/OpenFoodFactsProvider.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsProvider.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsProvider.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsProvider.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsProvider.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsProvider.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsProvider.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsProvider.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/OpenFoodFactsProvider~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Services/ProductAPIProvider.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductAPIProvider.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductAPIProvider.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductAPIProvider.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductAPIProvider.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductAPIProvider.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductAPIProvider.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductAPIProvider.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductAPIProvider~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Services/UPCDatabaseProvider.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseProvider.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseProvider.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseProvider.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseProvider.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseProvider.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseProvider.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseProvider.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/UPCDatabaseProvider~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/ViewModels/ProductLookupViewModel.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductLookupViewModel.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductLookupViewModel.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductLookupViewModel.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductLookupViewModel.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductLookupViewModel.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductLookupViewModel.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductLookupViewModel.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ProductLookupViewModel~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Views/AddItemView.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/AddItemView.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/AddItemView.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/AddItemView.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/AddItemView.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/AddItemView.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/AddItemView.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/AddItemView.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/AddItemView~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Views/BarcodeScannerView.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeScannerView.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeScannerView.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeScannerView.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeScannerView.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeScannerView.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeScannerView.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeScannerView.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/BarcodeScannerView~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Views/ItemListView.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ItemListView.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ItemListView.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ItemListView.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ItemListView.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ItemListView.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ItemListView.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ItemListView.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/ItemListView~partial.swiftmodule"
+  },
+  "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/build/KitchenInventory.build/Debug-iphonesimulator/KitchenInventory.build/Objects-normal/x86_64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

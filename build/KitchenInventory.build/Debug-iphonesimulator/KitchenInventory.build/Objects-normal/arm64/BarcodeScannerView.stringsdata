@@ -1,0 +1,64 @@
+{
+  "source": "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/Views/BarcodeScannerView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Scan Barcode",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 67
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scanning Error",
+        "location": {
+          "startingColumn": 14,
+          "startingLine": 70
+        }
+      },
+      {
+        "comment": "",
+        "key": "Barcode scanning is not available on this device",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scanner Unavailable",
+        "location": {
+          "startingColumn": 13,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 40
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 71
+        }
+      },
+      {
+        "comment": "",
+        "key": "Position barcode within frame",
+        "location": {
+          "startingColumn": 12,
+          "startingLine": 120
+        }
+      }
+    ]
+  },
+  "version": 1
+}

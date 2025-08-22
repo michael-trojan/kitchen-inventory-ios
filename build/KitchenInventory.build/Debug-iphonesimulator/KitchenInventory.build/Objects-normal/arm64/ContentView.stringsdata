@@ -1,0 +1,344 @@
+{
+  "source": "/Users/michaeltrojan/Developer/code/kitchen-inventory-ios/KitchenInventory/KitchenInventory/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Inventory",
+        "location": {
+          "startingColumn": 17,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "Quick Scan",
+        "location": {
+          "startingColumn": 17,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "Settings",
+        "location": {
+          "startingColumn": 17,
+          "startingLine": 30
+        }
+      },
+      {
+        "comment": "",
+        "key": "Quick Scan",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Quick Scan",
+        "location": {
+          "startingColumn": 14,
+          "startingLine": 50
+        }
+      },
+      {
+        "comment": "",
+        "key": "Quickly add items to your inventory by scanning their barcodes",
+        "location": {
+          "startingColumn": 14,
+          "startingLine": 54
+        }
+      },
+      {
+        "comment": "",
+        "key": "Start Scanning",
+        "location": {
+          "startingColumn": 17,
+          "startingLine": 60
+        }
+      },
+      {
+        "comment": "",
+        "key": "Last Scanned",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 72
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add Item",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 247
+        }
+      },
+      {
+        "comment": "",
+        "key": "Product Lookup",
+        "location": {
+          "startingColumn": 14,
+          "startingLine": 264
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scanned Barcode",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 123
+        }
+      },
+      {
+        "comment": "",
+        "key": "Product Image",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "Item Details",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 163
+        }
+      },
+      {
+        "comment": "",
+        "key": "Expiration",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 176
+        }
+      },
+      {
+        "comment": "",
+        "key": "Additional Info",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 186
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nutrition Facts (per 100g)",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 192
+        }
+      },
+      {
+        "comment": "",
+        "key": "Type:",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 131
+        }
+      },
+      {
+        "comment": "",
+        "key": "Product found: %@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 141
+        }
+      },
+      {
+        "comment": "",
+        "key": "Item Name",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 164
+        }
+      },
+      {
+        "comment": "",
+        "key": "Quantity: %lld",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 167
+        }
+      },
+      {
+        "comment": "",
+        "key": "Category",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 169
+        }
+      },
+      {
+        "comment": "",
+        "key": "Has Expiration Date",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 177
+        }
+      },
+      {
+        "comment": "",
+        "key": "Expiration Date",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 180
+        }
+      },
+      {
+        "comment": "",
+        "key": "Notes",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 187
+        }
+      },
+      {
+        "comment": "",
+        "key": "Calories",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 195
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld kcal",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 197
+        }
+      },
+      {
+        "comment": "",
+        "key": "Protein",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 203
+        }
+      },
+      {
+        "comment": "",
+        "key": "Carbohydrates",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 211
+        }
+      },
+      {
+        "comment": "",
+        "key": "Fat",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 219
+        }
+      },
+      {
+        "comment": "",
+        "key": "Looking up product...",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 238
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 251
+        }
+      },
+      {
+        "comment": "",
+        "key": "Save",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 258
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 265
+        }
+      },
+      {
+        "comment": "",
+        "key": "Settings",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 330
+        }
+      },
+      {
+        "comment": "",
+        "key": "About",
+        "location": {
+          "startingColumn": 17,
+          "startingLine": 306
+        }
+      },
+      {
+        "comment": "",
+        "key": "Data",
+        "location": {
+          "startingColumn": 17,
+          "startingLine": 322
+        }
+      },
+      {
+        "comment": "",
+        "key": "Version",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 308
+        }
+      },
+      {
+        "comment": "",
+        "key": "1.0.0",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 310
+        }
+      },
+      {
+        "comment": "",
+        "key": "Developer",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 315
+        }
+      },
+      {
+        "comment": "",
+        "key": "Michael Trojan",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 317
+        }
+      },
+      {
+        "comment": "",
+        "key": "Export Inventory",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 323
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear All Data",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 326
+        }
+      }
+    ]
+  },
+  "version": 1
+}
